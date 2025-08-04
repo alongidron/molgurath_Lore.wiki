@@ -1,1 +1,0 @@
-https://raw.githubusercontent.com/alongidron/molgurath_wiki/main/images/father-crow.png
